@@ -24,10 +24,9 @@ class Prestador(models.Model):
 
 class Morador(models.Model):
     nome = models.CharField(max_length=150)
-    cpf = models.CharField(max_length=14, unique=True)
     email = models.EmailField(max_length=100, unique=True)
-    senha = models.CharField(max_length=255)
-    telefone = models.CharField(max_length=20)
+    cidade = models.CharField(max_length=100)
+    senha = models.CharField(max_length=128)
 
     def __str__(self):
         return self.nome

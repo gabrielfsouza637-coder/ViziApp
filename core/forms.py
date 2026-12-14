@@ -1,5 +1,5 @@
 from django import forms
-from .models import Prestador
+from .models import Prestador, Morador
 
 class PrestadorEditarForm(forms.ModelForm):
     senha_confirmacao = forms.CharField(
@@ -22,3 +22,11 @@ class PrestadorForm(forms.ModelForm):
     class Meta:
         model = Prestador
         fields = ['nome', 'cpf', 'email', 'senha', 'whatsapp', 'horario', 'servico']
+
+class MoradorForm(forms.ModelForm):
+    senha = forms.CharField(
+        widget=forms.PasswordInput(attrs={'placeholder': 'Crie uma senha'})
+    )
+    class Meta:
+        model = Morador
+        fields = ['nome', 'email', 'cidade', 'senha']

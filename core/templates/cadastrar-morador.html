@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+
+{% block title %}Cadastro de Morador - ViziApp{% endblock %}
+
+{% block content %}
+<div class="form-card">
+    <h1>Cadastro de Morador</h1>
+
+    <form method="POST">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit" class="btn-submit">Criar Minha Conta</button>
+    </form>
+
+    <a href="{% url 'escolher_cadastro' %}" class="link-voltar">Voltar</a>
+</div>
+{% endblock %}

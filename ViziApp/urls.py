@@ -30,4 +30,5 @@ urlpatterns = [
     path('login/' , views.login, name='tela-login'),
     path('cadastro/', views.escolher_cadastro, name='escolher_cadastro'),
     path('editar_prestador/<int:id>/', views.editar_prestador, name='editar_prestador'),
+    path('cadastrar-morador/', views.cadastrar_morador, name='cadastrar_morador'),
 ]
