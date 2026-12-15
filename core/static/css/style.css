@@ -75,7 +75,7 @@ nav a:hover {
     background-color: #0F393E;
 }
 
-/* ================= PÁGINAS INTERNAS E FORMULÁRIOS ================= */
+/* ================= Aqui estão as PÁGINAS INTERNAS E FORMULÁRIOS ================= */
 .container-pagina {
     max-width: 960px;
     margin: 40px auto;
@@ -165,7 +165,7 @@ nav a:hover {
     text-decoration: underline;
 }
 
-/* --- Listagem dos prestadores --- */
+/* --- Aqui está a Listagem dos prestadores --- */
 .tabela-viziapp {
     width: 100%;
     border-collapse: collapse;
@@ -201,7 +201,7 @@ main {
     width: 100%;
 }
 
-/* --- Aqui está a linkagemn para o rodapé funcionar em todas as páginas --- */
+/* --- Aqui está a linkagem para o rodapé funcionar em todas as páginas --- */
 footer {
     background-color: #164E55;
     color: #E2E8F0;
@@ -643,7 +643,7 @@ nav a {
     margin-bottom: 28px;
 }
 
-/* --- CARD DE LOGIN --- */
+/* --- Aqui está o CARD DE LOGIN --- */
 .auth-card {
     background-color: #FFFFFF;
     padding: 36px 32px;
@@ -711,7 +711,7 @@ nav a {
     text-decoration: underline;
 }
 
-/* --- CARDS "SOU MORADOR" / "SOU PRESTADOR" --- */
+/* --- Aqui estão os cards de "sou morador e pretsador" --- */
 .escolha-lista {
     display: flex;
     flex-direction: column;
@@ -810,7 +810,7 @@ nav a {
     color: #D95D39;
 }
 
-/* ================= Constrastes maiores para os cards do formulário ================= */
+/* ================= Aqui decidimos colocar Constrastes maiores para os cards do formulário ================= */
 .form-card label,
 .campo-grupo label {
     color: #0F172A;

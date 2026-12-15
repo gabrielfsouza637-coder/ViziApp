@@ -84,7 +84,7 @@ def login(request):
         email = request.POST.get('email')
         senha = request.POST.get('senha')
 
-        # 1. Verifica se é um Morador
+        # 1. aqui há a Verificação se é um Morador
         morador = Morador.objects.filter(email=email).first()
         if morador:
             if morador.senha == senha:
@@ -95,7 +95,7 @@ def login(request):
             else:
                 erro = "Senha incorreta. Tente novamente."
 
-        # 2. Se não for Morador, verifica se é um Prestador
+        # 2. Aqui, Se não for Morador, verifica se é um Prestador
         else:
             prestador = Prestador.objects.filter(email=email).first()
             if prestador:

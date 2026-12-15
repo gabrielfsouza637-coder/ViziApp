@@ -6,7 +6,7 @@ class Prestador(models.Model):
     ]
 
     nome = models.CharField(max_length=150)
-    cpf = models.CharField(max_length=14, unique=True)  # <-- Aqui é o elemento que garante que não haverá CPFs duplicados!
+    cpf = models.CharField(max_length=14, unique=True)  # <-- Aqui nós criamos o elemento que garante que não haverá CPFs duplicados!
     email = models.EmailField(max_length=100)
     senha = models.CharField(max_length=128)
     whatsapp = models.CharField(max_length=20)
@@ -30,8 +30,6 @@ class Morador(models.Model):
 
     def __str__(self):
         return self.nome
-
-from django.db import models
 
 class Prestador(models.Model):
     OPCOES_SERVICO = [
